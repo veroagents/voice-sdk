@@ -1,6 +1,6 @@
 {
   "name": "@veroai/voice",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "VeroAI Voice SDK - Build voice applications with webhooks, real-time call control, and WebRTC",
   "type": "module",
   "main": "./dist/index.js",
